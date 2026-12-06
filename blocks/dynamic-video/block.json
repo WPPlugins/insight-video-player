@@ -1,0 +1,122 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dynamic-video-block/player",
+	"version": "1.0.0",
+	"title": "Insight Video Player",
+	"category": "wpinsight",
+	"icon": "video-alt3",
+	"description": "Video from a direct URL — MP4, WebM, or oEmbed with optional poster popup.",
+	"keywords": [ "video", "videos", "custom", "dynamic", "mp4", "webm", "bunny", "acf", "embed", "movie", "film", "custom field", "custom video", "dynamic video", "url", "media" ],
+	"textdomain": "insight-video-player",
+	"attributes": {
+		"dvbVideoSource": {
+			"type": "string",
+			"default": "url"
+		},
+		"dvbVideoKey": {
+			"type": "string",
+			"default": ""
+		},
+		"dvbVideoUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"dvbPosterSource": {
+			"type": "string",
+			"default": "default"
+		},
+		"dvbPosterKey": {
+			"type": "string",
+			"default": ""
+		},
+		"dvbPosterUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"dvbPopupWidth": {
+			"type": "number",
+			"default": 720
+		},
+		"dvbPopupWidthTablet": {
+			"type": "string",
+			"default": "inherit"
+		},
+		"dvbPopupWidthMobile": {
+			"type": "string",
+			"default": "inherit"
+		},
+		"dvbPopupWidthTabletUnit": {
+			"type": "string",
+			"default": "%"
+		},
+		"dvbPopupWidthMobileUnit": {
+			"type": "string",
+			"default": "%"
+		},
+		"dvbAccessibleAbout": {
+			"type": "string",
+			"default": ""
+		},
+		"dvbSchemaDescription": {
+			"type": "string",
+			"default": ""
+		},
+		"dvbPlayIconColor": {
+			"type": "string",
+			"default": "rgba(0, 0, 0, 0.55)"
+		},
+		"dvbConvertHlsToMp4": {
+			"type": "boolean",
+			"default": false
+		},
+		"dvbUseHlsJs": {
+			"type": "boolean",
+			"default": false
+		},
+		"dvbAutoplay": {
+			"type": "boolean",
+			"default": true
+		},
+		"dvbPosterAspectRatio": {
+			"type": "string",
+			"default": "16-9"
+		},
+		"dvbPosterBorderRadius": {
+			"type": "number",
+			"default": 0
+		},
+		"dvbPosterLogoUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"dvbPosterLogoMaxWidth": {
+			"type": "number",
+			"default": 80
+		},
+		"dvbPosterLogoPosition": {
+			"type": "string",
+			"default": "top-left"
+		},
+		"dvbOpenWithClass": {
+			"type": "boolean",
+			"default": false
+		},
+		"dvbTriggerClass": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"usesContext": [ "postId", "postType" ],
+	"editorScript": "dynamic-video-block-player-editor",
+	"editorStyle": "dynamic-video-block-editor",
+	"render": "file:./render.php"
+}
